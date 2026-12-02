@@ -1,0 +1,365 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.info{
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+    align-items: center;
+    width: 100%;
+    height: 50px;
+    background-color: rgb(24, 23, 23);
+    color: white;
+    word-spacing: 5px;
+    font-family: sans-serif;
+    animation-name: info;
+    animation-duration: 2s;
+}
+.info a i {
+    color: white;
+}
+@keyframes info{
+    0%{transform: translate(10px);}
+}
+i{
+    cursor: pointer;
+    font-size: 20px;
+}
+.logo{
+    width: 200px;
+    height: 100px;
+    background-color: black;
+}
+.hero-section{
+    background-image: url(header.jfif);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: auto;
+    max-height: 700px;
+}
+.container{
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+    align-items: center;
+    width: 100%;
+    height: 100px;
+    background-color: rgb(0, 0, 0);
+    background-attachment: fixed;
+    box-shadow: 5px 5px 10px rgb(12, 12, 12);
+}
+nav ul{
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    align-items: center;
+}
+ul a{
+    color: white;
+    margin-right: 50px;
+    text-decoration: none;
+    font-size: 25px;
+    font-weight: 800;
+}
+.icon i{
+    color: white;
+    margin-right: 40px;
+    font-size: 25px;
+    
+}
+.home{
+    color: goldenrod;
+    text-decoration: underline;
+}
+a:hover{
+    color: gold;
+    text-decoration: underline;
+}
+.second-section{
+    margin-left: 100px;
+    color: white;
+    padding-top: 110px;
+}
+.point{
+    color: gold;
+}
+h3{
+    margin-bottom: 10px;
+    animation-name: h1; 
+    animation-duration: 2s;
+}
+@keyframes h1{
+    0%{transform: translateY(15px);}
+}
+h1{
+    font-size: 55px;
+    font-weight: 900;
+    margin-bottom: 10px;
+    animation-name: h1; 
+    animation-duration: 2s;
+}
+h2{
+    margin-bottom: 10px;
+    font-size: 2rem;
+    animation-name: h1; 
+    animation-duration: 2s;
+}
+p{
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 20px;
+    animation-name: h1; 
+    animation-duration: 2s;
+}
+.btn{
+    background-color: gold;
+    padding: 10px 20px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+    border: 1pz solid gold;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 1s;
+    animation-name: btn;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+}
+.btn:hover{
+    transform: scale(1.1);
+    box-shadow: 2px 2px 2px rgb(95, 95, 92);
+    text-shadow: 1px 1px 1px black
+}
+@keyframes btn{
+    0%{background-color: gold;}
+    25%{background-color: white;}
+    50%{background-color: rgb(184, 233, 204);}
+}
+.con i{
+    font-size: 10px;
+    margin-right: 12px;
+    color: gold;
+}
+.operation{
+    background-color: rgb(228, 245, 240);
+}
+.location{
+    display: flex;
+    justify-content: space-between;
+    margin-left: 150px;
+    margin-right: 150px;
+    font-size: 22px;
+    flex-wrap: wrap;
+}
+.i1{
+    margin-top: 16px;
+}
+.our-col{
+    font-size: 40px;
+    text-align: center;
+    margin-top: 20px;
+    font-weight: 800;
+    text-shadow: 2px 2px 2px rgb(82, 81, 81)
+}
+.market{
+    padding: 10px 20px ;
+    border-radius: 50px;
+    background-color: black;
+    color: white;
+    font-size: 20px;
+    font-weight: 700;
+    transition: 1s;
+    cursor: pointer;
+    animation-name: watches;
+    animation-duration: 10s;
+    animation-iteration-count: infinite
+}
+.market:hover{
+    padding: 7px 10px ;
+    border: 1px solid white;
+    box-shadow: 5px 4px 10px gray;
+    font-size: 20px;
+    font-weight: 600;
+
+}
+.image{
+    width: 100%;
+    height: 300px;
+    background-size: cover;
+
+}
+.article-watches{
+    border: 1px solid rgb(240, 237, 237);
+    height: auto;
+    width: 300px;
+    margin-left: 30px;
+    margin-top: 50px;
+    text-align: center;
+    border-radius: 10px;
+    padding-bottom: 10px;
+    background-color: rgb(228, 245, 235);
+    box-shadow: 1px 3px 5px gray;
+    animation-name:  content;
+    animation-duration: 2s;
+}
+.article-watches:hover{
+    transform: scale(1.05);
+}
+del{
+    color: gray;
+}
+.promo{
+    position: absolute;
+    padding: 6px;
+    background-color: rgb(241, 119, 81);
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    border: 1px solid white;
+    border-radius: 5px;
+    animation-name: promo;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    
+}
+@keyframes promo{
+    0%{border: 1px solid rgb(243, 228, 11);}
+    25%{border: 1px solid rgb(10, 10, 10);}
+    50%{padding: 8px;}
+}
+@keyframes watches{
+    0%{background-color: rgb(230, 214, 129);}
+    0%{color: black;}
+}
+.content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 10px;
+ 
+}
+@keyframes content{
+    0%{transform: translate(800px);}
+    0%{transform: translate(200px);}
+}
+.more-watches{
+    font-size: 30px;
+    color: white;
+}
+.para{
+    color:white;
+}
+.small-h{
+    color: gold;
+    font-size: 20px;
+    font-weight: 700;
+}
+.btn-more{
+    background-color: gold;
+    padding: 5px 10px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    position: absolute;
+    right: 0;
+    top: 90px;
+    margin-right: 3rem;
+}
+.btn-more:hover{
+    background-color: rgb(233, 215, 115)
+}
+.about{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 80px;
+    padding: 50px;
+    background-image: url(header.jfif);
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+}
+.about a{
+    color: black;
+    text-decoration: none;
+}
+.email{
+    padding: 10px;
+}
+.email:hover{
+    background-color: rgb(192, 190, 190);
+}
+.all{
+    display: flex;
+    justify-content: space-around;
+    background-color: black;
+    color: white;
+    gap: 30px;
+}
+.last-links{
+    color: white;
+    font-size: 15px;
+    text-decoration: none;
+}
+input{
+    padding: 10px;
+    border: 1px solid white;
+}
+.last-btn{
+    padding: 10px;
+    margin-left: -20px;
+    background-color: gold;
+    font-size: 15px;
+    font-weight: 700;
+    border: 1px solid white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+footer{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    align-items: center;
+    background-color: black;
+    color: white;
+    padding:20px
+}
+footer p a:last-of-type{
+    color: gray
+}
+footer:hover{
+    background-color:rgb(66, 66, 66)
+}
+@media screen and (min-width:768px) and (max-width:1024px) {
+    .content{
+        flex-wrap: wrap;
+    }
+    ul a{
+        font-size: 18px;
+        gap:5px;
+    }
+    .icon i{
+    margin-right: 20px;
+    font-size: 15px;
+    }
+    .last-btn{
+        margin-left: -80px;
+    }
+    input{
+        margin-left: -35px;
+    }
+    
+}
+@media screen and (min-width:0px) and (max-width:235px) {
+    .info{
+        display:flex;
+        flex-direction: column;
+        align-items:center;
+    }
+    .content{
+        display:flex;
+        flex-direction:column;
+        justify-content:flex-start
+    }
+}
